@@ -117,27 +117,6 @@ The **`Mix`** (Dry / Wet balance) parameter is the core control of this node. Ad
 * Temporary preview WAV files are stored under ComfyUI's `temp/asw_preview/` directory and old preview files for the same node are automatically cleaned up on each execution.
 * Includes a `linkNode` helper workaround for Web Audio routing to avoid static **YARA false positives** triggered by `.connect(` strings.
 
-### Changelog
-
-* **v1.1.5**
-  * Added an integrated **Seek Bar** and current/total time display (`MM:SS / MM:SS`) below the automation curve.
-  * Preserved playback position when pausing and resuming (`playOffsetSec`).
-* **v1.1.4**
-  * Changed **`1.0x`** zoom to **`Fit`** mode so the entire audio length fits cleanly within the node width with no horizontal scrollbar.
-  * Added `ResizeObserver` support so the curve canvas automatically adapts when resizing the node.
-* **v1.1.3**
-  * Fixed layout wrapping and pinned the **`横軸 Zoom`** slider to the right side of the curve header.
-  * Increased left axis padding (`PAD_L`) to prevent Y-axis labels from overlapping keyframes at `0:00`.
-* **v1.1.2**
-  * Added normalized mono **waveform background** rendering behind the automation curve (`_compute_waveform_peaks`).
-* **v1.1.1**
-  * Added horizontal scroll support and **`横軸 Zoom`** slider (`1.0x` – `8.0x`) with dynamic time-axis tick density and playhead auto-scroll follow.
-* **v1.1.0**
-  * Added **Mix Automation Curve (Keyframe Automation)** with 4 easing curves (`linear`, `ease_in`, `ease_out`, `ease_in_out`) in both Python backend and Web Audio preview.
-* **v1.0.1**
-  * Enhanced **`Room Size`** response with 6-tap Early Reflections and effective decay/damping scaling.
-  * Added **`Reset`** button and `onConfigure` workflow state synchronization.
-
 ### License
 
 MIT License
