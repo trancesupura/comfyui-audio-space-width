@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-audio-space-width"
 description = "A fast, zero-extra-dependency Stereo Width (M/S + Mono Bass) and Convolution Reverb custom node for ComfyUI with keyframe Mix automation curves, waveform background, zoomable timeline, seek bar, interactive Web Audio A/B preview UI, real-time vectorscope, correlation meter, and presets."
-version = "1.1.6"
+version = "1.1.7"
 license = { file = "LICENSE" }
 dependencies = []
 
